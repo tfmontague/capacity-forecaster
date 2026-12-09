@@ -19,13 +19,14 @@ Part of an AI product management portfolio by **Topaz Montague**. Every project 
 ## Run it locally
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 python data/generate_data.py   # recreate the synthetic data (seed 42)
 python evaluate.py             # backtest all models, writes docs/evaluation.json
+python train.py                # train on all history, writes models/model.json
 streamlit run app.py           # open the demo
 ```
 
-No API key needed: the model runs inside the app.
+No API key needed. The live app loads the saved model, so it only needs the small runtime packages in `requirements.txt` and wakes faster.
 
 ## Results so far (evaluation on synthetic data)
 

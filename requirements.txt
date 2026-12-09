@@ -1,7 +1,5 @@
+# Runtime only: what the live app needs. Kept small so the app wakes fast.
 streamlit>=1.40
 pandas>=2.2
 numpy>=1.26
-scipy>=1.13
-scikit-learn>=1.5
-statsmodels>=0.14
 plotly>=5.24

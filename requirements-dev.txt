@@ -1,0 +1,5 @@
+# Training and evaluation (train.py, evaluate.py)
+-r requirements.txt
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14

@@ -1,7 +1,7 @@
 """Implementation Capacity Forecaster: Streamlit demo.
 
 Run locally:  streamlit run app.py
-No API calls and no API key: the model runs inside the app.
+No API calls and no API key. The model is trained offline (train.py) and loaded from models/model.json.
 """
 import json
 from pathlib import Path
@@ -10,8 +10,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from forecast import (DEFAULT_HOURS, DEFAULT_HOURS_PER_CONSULTANT,
-                      SharedSeasonModel, load, to_capacity)
+from model_runtime import (DEFAULT_HOURS, DEFAULT_HOURS_PER_CONSULTANT,
+                           SavedSharedSeasonModel, load_history, to_capacity)
 
 DISCLAIMER = ("Independent portfolio project built with synthetic data. "
               "Not affiliated with or endorsed by any employer or client.")
@@ -25,12 +25,13 @@ st.set_page_config(page_title="Implementation Capacity Forecaster", layout="wide
 
 @st.cache_data
 def get_data():
-    return load(str(Path(__file__).parent / "data" / "go_lives.csv"))
+    return load_history(Path(__file__).parent / "data" / "go_lives.csv")
 
 
 @st.cache_resource
-def get_model(_df):
-    return SharedSeasonModel().fit(_df)
+def get_model():
+    # Trained offline by train.py; loading saved coefficients keeps start-up fast.
+    return SavedSharedSeasonModel(Path(__file__).parent / "models" / "model.json")
 
 
 @st.cache_data
@@ -40,7 +41,7 @@ def get_evaluation():
 
 
 df = get_data()
-model = get_model(df)
+model = get_model()
 types = sorted(df.work_type.unique())
 
 st.caption(DISCLAIMER)
