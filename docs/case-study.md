@@ -180,7 +180,7 @@ Model card: *[link to Responsible AI Kit, coming]*
 
 - **What worked:** testing more than once. The single holdout would have let me ship a model with no real edge.
 - **What I'd change:** score in hours from day one. Counting go-lives hid the fact that new clients drive most of the risk.
-- **Next iterations:** add planned go-lives already on the books as an input; show the gap by role, not just headcount; send an alert when a month's forecast crosses the team line.
+- **Next iterations:** add planned go-lives already on the books as an input; show the gap by role, in addition to headcount; send an alert when a month's forecast crosses the team line.
 
 ## How I used AI to build this
 
@@ -190,4 +190,4 @@ Model card: *[link to Responsible AI Kit, coming]*
   - *"Rerun the evaluation as a rolling backtest from four starting points, and score error in consultant hours, not go-live counts."*
   - *"Add a forecaster that knows the true expected values. How much of the error is just randomness?"*
 - **Caught in review:** the first version summed each work type's high end to get the total range, which overstated it. Work types rarely peak in the same month, so the total range is now simulated.
-- **Time:** about [X] hours end to end, against an estimated [Y] without AI. *[Peppa: fill in.]*
+- **Time:** about 2 hours end to end, against an estimated 6 without AI.
