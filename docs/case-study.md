@@ -161,7 +161,7 @@ flowchart LR
 - **Using quiet months to justify cuts.** *Mitigation:* frame quiet months as capacity for training and backlog; a person makes every staffing decision.
 - **Drift** when the client mix changes. *Mitigation:* rerun the backtest every quarter, and the PRD names the triggers that reopen the model decision.
 
-Model card: *[link to Responsible AI Kit, coming]*
+Model card: see the Responsible AI Evaluation Kit.
 
 ## Iterate
 
