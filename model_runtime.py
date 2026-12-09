@@ -57,22 +57,52 @@ def load_history(path):
     return df
 
 
-def to_capacity(forecast, hours, hours_per_consultant, headcount,
-                level=0.8, draws=5000, seed=7):
+def _poisson_pmf(lam):
+    """Poisson probabilities 0..k, with k far enough into the tail to be exact to print."""
+    k = int(lam + 12 * np.sqrt(lam) + 20)
+    pmf = np.empty(k + 1)
+    pmf[0] = np.exp(-lam)
+    for i in range(1, k + 1):
+        pmf[i] = pmf[i - 1] * lam / i
+    return pmf
+
+
+def total_hours_quantile(lams, hours, p):
+    """Exact quantile of total hours = sum(hours_i * N_i), N_i ~ Poisson(lam_i).
+
+    Computed by convolving each work type's distribution on a grid of hours,
+    so the app and the browser demo give identical answers (no simulation noise).
+    """
+    hrs = [int(round(h)) for h in hours]
+    nz = [h for h in hrs if h > 0]
+    if not nz:
+        return 0.0
+    g = int(np.gcd.reduce(nz))
+    dist = np.array([1.0])
+    for lam, h in zip(lams, hrs):
+        if h <= 0:
+            continue
+        pmf, step = _poisson_pmf(lam), h // g
+        v = np.zeros((len(pmf) - 1) * step + 1)
+        v[::step] = pmf
+        dist = np.convolve(dist, v)
+    return float(np.searchsorted(np.cumsum(dist), p) * g)
+
+
+def to_capacity(forecast, hours, hours_per_consultant, headcount, level=0.8):
     """Turn a go-live forecast into consultant need per month.
 
-    The high end of the total is simulated, not summed: work types rarely all
-    peak in the same month, so adding each type's high end would overstate it.
+    The high end of the total is computed from the combined distribution, not
+    summed per type: work types rarely all peak in the same month, so adding
+    each type's high end would overstate it.
     """
-    rng = np.random.default_rng(seed)
     rows = []
     for month, f in forecast.groupby("month"):
         h = f["work_type"].map(hours).to_numpy(float)
         lam = f["expected"].to_numpy(float)
-        sims = rng.poisson(lam, size=(draws, len(lam))) @ h
         rows.append({"month": month, "hours": float(lam @ h),
-                     "hours_low": float(np.quantile(sims, (1 - level) / 2)),
-                     "hours_high": float(np.quantile(sims, 1 - (1 - level) / 2))})
+                     "hours_low": total_hours_quantile(lam, h, (1 - level) / 2),
+                     "hours_high": total_hours_quantile(lam, h, 1 - (1 - level) / 2)})
     g = pd.DataFrame(rows)
     for col, src in [("consultants_needed", "hours"),
                      ("consultants_needed_low", "hours_low"),

@@ -1,0 +1,346 @@
+{
+ "note": "Synthetic data. Model trained offline by train.py.",
+ "model": {
+  "note": "Shared-season Poisson regression trained on synthetic data.",
+  "types": [
+   "Add-on service",
+   "Amendment",
+   "Expansion",
+   "New client"
+  ],
+  "origin": "2022-12-01",
+  "last": "2026-11-01",
+  "coef": [
+   1.8730802973559675,
+   2.9005924720482086,
+   2.3174703574886295,
+   1.9209291375700797,
+   0.2429971193413244,
+   -0.001977451454778124,
+   0.10988207483094675,
+   0.09673131595270879,
+   -0.044066826290905164,
+   -0.057305097432391164,
+   -0.2290578123584421,
+   -0.3442821688484682,
+   -0.2642486503559746,
+   0.060982259043994194,
+   -0.09194013667054451,
+   -0.14397541106333606,
+   -0.316512085256971,
+   -0.18313173723714649,
+   -0.3785402046868388
+  ]
+ },
+ "history": {
+  "2022-12": {
+   "New client": 4,
+   "Expansion": 9,
+   "Amendment": 17,
+   "Add-on service": 6
+  },
+  "2023-01": {
+   "New client": 12,
+   "Expansion": 8,
+   "Amendment": 21,
+   "Add-on service": 14
+  },
+  "2023-02": {
+   "New client": 9,
+   "Expansion": 15,
+   "Amendment": 14,
+   "Add-on service": 6
+  },
+  "2023-03": {
+   "New client": 7,
+   "Expansion": 11,
+   "Amendment": 9,
+   "Add-on service": 3
+  },
+  "2023-04": {
+   "New client": 6,
+   "Expansion": 6,
+   "Amendment": 20,
+   "Add-on service": 4
+  },
+  "2023-05": {
+   "New client": 6,
+   "Expansion": 11,
+   "Amendment": 10,
+   "Add-on service": 5
+  },
+  "2023-06": {
+   "New client": 1,
+   "Expansion": 7,
+   "Amendment": 10,
+   "Add-on service": 1
+  },
+  "2023-07": {
+   "New client": 10,
+   "Expansion": 3,
+   "Amendment": 23,
+   "Add-on service": 4
+  },
+  "2023-08": {
+   "New client": 5,
+   "Expansion": 11,
+   "Amendment": 12,
+   "Add-on service": 9
+  },
+  "2023-09": {
+   "New client": 5,
+   "Expansion": 7,
+   "Amendment": 17,
+   "Add-on service": 5
+  },
+  "2023-10": {
+   "New client": 8,
+   "Expansion": 10,
+   "Amendment": 14,
+   "Add-on service": 3
+  },
+  "2023-11": {
+   "New client": 1,
+   "Expansion": 9,
+   "Amendment": 19,
+   "Add-on service": 3
+  },
+  "2023-12": {
+   "New client": 4,
+   "Expansion": 5,
+   "Amendment": 17,
+   "Add-on service": 3
+  },
+  "2024-01": {
+   "New client": 7,
+   "Expansion": 13,
+   "Amendment": 20,
+   "Add-on service": 14
+  },
+  "2024-02": {
+   "New client": 11,
+   "Expansion": 12,
+   "Amendment": 16,
+   "Add-on service": 13
+  },
+  "2024-03": {
+   "New client": 9,
+   "Expansion": 9,
+   "Amendment": 13,
+   "Add-on service": 5
+  },
+  "2024-04": {
+   "New client": 3,
+   "Expansion": 12,
+   "Amendment": 17,
+   "Add-on service": 9
+  },
+  "2024-05": {
+   "New client": 4,
+   "Expansion": 8,
+   "Amendment": 9,
+   "Add-on service": 4
+  },
+  "2024-06": {
+   "New client": 5,
+   "Expansion": 10,
+   "Amendment": 18,
+   "Add-on service": 10
+  },
+  "2024-07": {
+   "New client": 11,
+   "Expansion": 15,
+   "Amendment": 20,
+   "Add-on service": 12
+  },
+  "2024-08": {
+   "New client": 5,
+   "Expansion": 10,
+   "Amendment": 16,
+   "Add-on service": 7
+  },
+  "2024-09": {
+   "New client": 8,
+   "Expansion": 12,
+   "Amendment": 22,
+   "Add-on service": 11
+  },
+  "2024-10": {
+   "New client": 7,
+   "Expansion": 11,
+   "Amendment": 6,
+   "Add-on service": 12
+  },
+  "2024-11": {
+   "New client": 4,
+   "Expansion": 18,
+   "Amendment": 16,
+   "Add-on service": 11
+  },
+  "2024-12": {
+   "New client": 10,
+   "Expansion": 5,
+   "Amendment": 15,
+   "Add-on service": 7
+  },
+  "2025-01": {
+   "New client": 8,
+   "Expansion": 12,
+   "Amendment": 8,
+   "Add-on service": 13
+  },
+  "2025-02": {
+   "New client": 6,
+   "Expansion": 8,
+   "Amendment": 17,
+   "Add-on service": 9
+  },
+  "2025-03": {
+   "New client": 6,
+   "Expansion": 15,
+   "Amendment": 18,
+   "Add-on service": 17
+  },
+  "2025-04": {
+   "New client": 6,
+   "Expansion": 10,
+   "Amendment": 14,
+   "Add-on service": 7
+  },
+  "2025-05": {
+   "New client": 7,
+   "Expansion": 12,
+   "Amendment": 17,
+   "Add-on service": 7
+  },
+  "2025-06": {
+   "New client": 7,
+   "Expansion": 9,
+   "Amendment": 20,
+   "Add-on service": 8
+  },
+  "2025-07": {
+   "New client": 10,
+   "Expansion": 17,
+   "Amendment": 22,
+   "Add-on service": 9
+  },
+  "2025-08": {
+   "New client": 10,
+   "Expansion": 14,
+   "Amendment": 17,
+   "Add-on service": 10
+  },
+  "2025-09": {
+   "New client": 8,
+   "Expansion": 9,
+   "Amendment": 13,
+   "Add-on service": 11
+  },
+  "2025-10": {
+   "New client": 7,
+   "Expansion": 8,
+   "Amendment": 11,
+   "Add-on service": 8
+  },
+  "2025-11": {
+   "New client": 2,
+   "Expansion": 11,
+   "Amendment": 13,
+   "Add-on service": 12
+  },
+  "2025-12": {
+   "New client": 2,
+   "Expansion": 8,
+   "Amendment": 11,
+   "Add-on service": 8
+  },
+  "2026-01": {
+   "New client": 12,
+   "Expansion": 7,
+   "Amendment": 13,
+   "Add-on service": 13
+  },
+  "2026-02": {
+   "New client": 7,
+   "Expansion": 11,
+   "Amendment": 17,
+   "Add-on service": 15
+  },
+  "2026-03": {
+   "New client": 6,
+   "Expansion": 15,
+   "Amendment": 23,
+   "Add-on service": 19
+  },
+  "2026-04": {
+   "New client": 11,
+   "Expansion": 6,
+   "Amendment": 10,
+   "Add-on service": 16
+  },
+  "2026-05": {
+   "New client": 8,
+   "Expansion": 16,
+   "Amendment": 8,
+   "Add-on service": 9
+  },
+  "2026-06": {
+   "New client": 9,
+   "Expansion": 14,
+   "Amendment": 17,
+   "Add-on service": 8
+  },
+  "2026-07": {
+   "New client": 10,
+   "Expansion": 19,
+   "Amendment": 17,
+   "Add-on service": 13
+  },
+  "2026-08": {
+   "New client": 12,
+   "Expansion": 12,
+   "Amendment": 19,
+   "Add-on service": 17
+  },
+  "2026-09": {
+   "New client": 11,
+   "Expansion": 12,
+   "Amendment": 14,
+   "Add-on service": 13
+  },
+  "2026-10": {
+   "New client": 10,
+   "Expansion": 13,
+   "Amendment": 13,
+   "Add-on service": 10
+  },
+  "2026-11": {
+   "New client": 4,
+   "Expansion": 16,
+   "Amendment": 21,
+   "Add-on service": 14
+  }
+ },
+ "defaults": {
+  "hours": {
+   "New client": 150,
+   "Expansion": 70,
+   "Amendment": 15,
+   "Add-on service": 35
+  },
+  "hours_per_consultant": 120,
+  "headcount": 28,
+  "horizon": 6
+ },
+ "evaluation": {
+  "hours_wape": {
+   "Seasonal naive (baseline)": 0.1933302105122186,
+   "Holt-Winters": 0.18350714689062075,
+   "Trend + month model (v1)": 0.19426155126116956,
+   "Shared-season model (v2)": 0.17864948862268118,
+   "Noise floor (true expected values)": 0.11540349057117494
+  },
+  "coverage_80": 0.84375
+ }
+}

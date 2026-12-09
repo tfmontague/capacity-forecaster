@@ -117,7 +117,7 @@ flowchart LR
   D --> M[Shared-season model<br/>Poisson regression]
   D --> E[evaluate.py<br/>rolling backtest]
   E --> J[(evaluation.json)]
-  M --> S[5,000 simulations<br/>for the 80% range]
+  M --> S[Exact 80% range<br/>across work types]
   S --> A[Streamlit app]
   J --> A
   A --> U[Director decides]
@@ -189,5 +189,5 @@ Model card: *[link to Responsible AI Kit, coming]*
 - **Measure and Iterate:** the most useful moments were the prompts that challenged the first result:
   - *"Rerun the evaluation as a rolling backtest from four starting points, and score error in consultant hours, not go-live counts."*
   - *"Add a forecaster that knows the true expected values. How much of the error is just randomness?"*
-- **Caught in review:** the first version summed each work type's high end to get the total range, which overstated it. Work types rarely peak in the same month, so the total range is now simulated.
+- **Caught in review:** the first version summed each work type's high end to get the total range, which overstated it. Work types rarely peak in the same month, so the total range is now calculated from all work types together.
 - **Time:** about 2 hours end to end, against an estimated 6 without AI.

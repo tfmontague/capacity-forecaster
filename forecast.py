@@ -166,35 +166,5 @@ def wape(actual: np.ndarray, pred: np.ndarray) -> float:
 
 
 # ---------- capacity ----------
-
-DEFAULT_HOURS = {"New client": 150, "Expansion": 70, "Amendment": 15,
-                 "Add-on service": 35}
-DEFAULT_HOURS_PER_CONSULTANT = 120  # productive project hours per month
-
-
-def to_capacity(forecast: pd.DataFrame, hours: dict, hours_per_consultant: float,
-                headcount: float, level: float = 0.8, draws: int = 5000,
-                seed: int = 7) -> pd.DataFrame:
-    """Turn a go-live forecast into consultant need per month.
-
-    The high end of the total is simulated, not summed: work types rarely all
-    peak in the same month, so adding each type's high end would overstate it.
-    forecast: columns month, work_type, expected.
-    """
-    rng = np.random.default_rng(seed)
-    rows = []
-    for month, f in forecast.groupby("month"):
-        h = f["work_type"].map(hours).to_numpy(float)
-        lam = f["expected"].to_numpy(float)
-        sims = rng.poisson(lam, size=(draws, len(lam))) @ h
-        rows.append({"month": month,
-                     "hours": float(lam @ h),
-                     "hours_low": float(np.quantile(sims, (1 - level) / 2)),
-                     "hours_high": float(np.quantile(sims, 1 - (1 - level) / 2))})
-    g = pd.DataFrame(rows)
-    for col, src in [("consultants_needed", "hours"),
-                     ("consultants_needed_low", "hours_low"),
-                     ("consultants_needed_high", "hours_high")]:
-        g[col] = g[src] / hours_per_consultant
-    g["gap"] = g["consultants_needed"] - headcount
-    return g
+# One definition, shared with the app and mirrored in the site's browser demo.
+from model_runtime import DEFAULT_HOURS, DEFAULT_HOURS_PER_CONSULTANT, to_capacity  # noqa: E402,F401

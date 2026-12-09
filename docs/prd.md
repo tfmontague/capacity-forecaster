@@ -168,4 +168,4 @@ All figures are evaluation results on synthetic data.
 
 - Evaluation results: [`evaluation.json`](evaluation.json), produced by [`evaluate.py`](../evaluate.py)
 - Data generator: [`data/generate_data.py`](../data/generate_data.py) (seed 42)
-- Model settings: Poisson regression, L2 penalty 0.001; 80% ranges simulated from 5,000 Poisson draws per month
+- Model settings: Poisson regression, L2 penalty 0.001; 80% ranges calculated exactly from the combined Poisson distribution of all work types (no simulation noise)
