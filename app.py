@@ -16,7 +16,9 @@ from forecast import (DEFAULT_HOURS, DEFAULT_HOURS_PER_CONSULTANT,
 DISCLAIMER = ("Independent portfolio project built with synthetic data. "
               "Not affiliated with or endorsed by any employer or client.")
 HORIZON = 6
-ACCENT = "#2f6f6a"
+ACCENT = "#2EC4B6"   # teal
+MIST = "#8492B8"
+AMBER = "#F5A524"
 
 st.set_page_config(page_title="Implementation Capacity Forecaster", layout="wide")
 
@@ -97,16 +99,18 @@ hist = (df[df.work_type.isin(included)]
         .groupby("month").h.sum() / hpc)
 fig = go.Figure()
 fig.add_trace(go.Scatter(x=hist.index, y=hist.values, name="Past need (consultants)",
-                         line=dict(color="#5b6474")))
+                         line=dict(color=MIST)))
 fig.add_trace(go.Scatter(x=list(cap.month) + list(cap.month[::-1]),
                          y=list(cap.consultants_needed_high) + list(cap.consultants_needed[::-1]),
-                         fill="toself", fillcolor="rgba(47,111,106,0.15)",
+                         fill="toself", fillcolor="rgba(46,196,182,0.18)",
                          mode="lines", line=dict(width=0), name="Up to the 80% high end", hoverinfo="skip"))
 fig.add_trace(go.Scatter(x=cap.month, y=cap.consultants_needed, name="Forecast need (expected)",
                          line=dict(color=ACCENT, width=3)))
-fig.add_hline(y=headcount, line_dash="dash", line_color="#b4413c",
+fig.add_hline(y=headcount, line_dash="dash", line_color=AMBER,
               annotation_text=f"Your team: {headcount}", annotation_position="top left")
-fig.update_layout(height=420, margin=dict(l=10, r=10, t=30, b=10),
+fig.update_layout(template="plotly_dark", paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+                  font=dict(family="Figtree, sans-serif", color="#B8C4E0"),
+                  height=420, margin=dict(l=10, r=10, t=30, b=10),
                   yaxis_title="Consultants needed", legend=dict(orientation="h", y=-0.15))
 st.plotly_chart(fig, width="stretch")
 
