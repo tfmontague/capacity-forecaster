@@ -1,0 +1,87 @@
+{
+  "note": "Evaluation results on synthetic data.",
+  "horizon_months": 6,
+  "v1_single_holdout": {
+    "Seasonal naive (baseline)": {
+      "total_mape": 0.16670716003066777,
+      "hours_wape": 0.2009698275862069
+    },
+    "Holt-Winters": {
+      "total_mape": 0.10246439264320552,
+      "hours_wape": 0.15730260241302962
+    },
+    "Trend + month model (v1)": {
+      "total_mape": 0.0953208155896178,
+      "hours_wape": 0.1480781930522401
+    },
+    "Shared-season model (v2)": {
+      "total_mape": 0.09696141534823012,
+      "hours_wape": 0.13001349118005892
+    },
+    "Noise floor (true expected values)": {
+      "total_mape": 0.08700423347327362,
+      "hours_wape": 0.05110290948275861
+    }
+  },
+  "v2_rolling_backtest": {
+    "origins_months_of_history": [
+      30,
+      34,
+      38,
+      42
+    ],
+    "results": {
+      "Seasonal naive (baseline)": {
+        "total_mape_mean": 0.14761335771864942,
+        "hours_wape_mean": 0.1933302105122186,
+        "hours_wape_by_fold": [
+          0.19184086311530682,
+          0.23108157991878922,
+          0.14942857142857144,
+          0.2009698275862069
+        ]
+      },
+      "Holt-Winters": {
+        "total_mape_mean": 0.1558388437175761,
+        "hours_wape_mean": 0.18350714689062075,
+        "hours_wape_by_fold": [
+          0.17617137474657169,
+          0.24463240696694524,
+          0.15592220343593644,
+          0.15730260241302962
+        ]
+      },
+      "Trend + month model (v1)": {
+        "total_mape_mean": 0.16498056157985067,
+        "hours_wape_mean": 0.19426155126116956,
+        "hours_wape_by_fold": [
+          0.1810845536085021,
+          0.28927816059535993,
+          0.15860529778857613,
+          0.1480781930522401
+        ]
+      },
+      "Shared-season model (v2)": {
+        "total_mape_mean": 0.161557730059632,
+        "hours_wape_mean": 0.17864948862268118,
+        "hours_wape_by_fold": [
+          0.18089498343939694,
+          0.26146441191884495,
+          0.142225067952424,
+          0.13001349118005892
+        ]
+      },
+      "Noise floor (true expected values)": {
+        "total_mape_mean": 0.12341825290626775,
+        "hours_wape_mean": 0.11540349057117494,
+        "hours_wape_by_fold": [
+          0.16422575859743763,
+          0.20253872277593205,
+          0.04374657142857146,
+          0.05110290948275861
+        ]
+      }
+    },
+    "shared_model_80pct_interval_coverage": 0.84375
+  }
+}

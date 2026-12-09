@@ -1,0 +1,193 @@
+month,work_type,go_lives
+2022-12,New client,4
+2023-01,New client,12
+2023-02,New client,9
+2023-03,New client,7
+2023-04,New client,6
+2023-05,New client,6
+2023-06,New client,1
+2023-07,New client,10
+2023-08,New client,5
+2023-09,New client,5
+2023-10,New client,8
+2023-11,New client,1
+2023-12,New client,4
+2024-01,New client,7
+2024-02,New client,11
+2024-03,New client,9
+2024-04,New client,3
+2024-05,New client,4
+2024-06,New client,5
+2024-07,New client,11
+2024-08,New client,5
+2024-09,New client,8
+2024-10,New client,7
+2024-11,New client,4
+2024-12,New client,10
+2025-01,New client,8
+2025-02,New client,6
+2025-03,New client,6
+2025-04,New client,6
+2025-05,New client,7
+2025-06,New client,7
+2025-07,New client,10
+2025-08,New client,10
+2025-09,New client,8
+2025-10,New client,7
+2025-11,New client,2
+2025-12,New client,2
+2026-01,New client,12
+2026-02,New client,7
+2026-03,New client,6
+2026-04,New client,11
+2026-05,New client,8
+2026-06,New client,9
+2026-07,New client,10
+2026-08,New client,12
+2026-09,New client,11
+2026-10,New client,10
+2026-11,New client,4
+2022-12,Expansion,9
+2023-01,Expansion,8
+2023-02,Expansion,15
+2023-03,Expansion,11
+2023-04,Expansion,6
+2023-05,Expansion,11
+2023-06,Expansion,7
+2023-07,Expansion,3
+2023-08,Expansion,11
+2023-09,Expansion,7
+2023-10,Expansion,10
+2023-11,Expansion,9
+2023-12,Expansion,5
+2024-01,Expansion,13
+2024-02,Expansion,12
+2024-03,Expansion,9
+2024-04,Expansion,12
+2024-05,Expansion,8
+2024-06,Expansion,10
+2024-07,Expansion,15
+2024-08,Expansion,10
+2024-09,Expansion,12
+2024-10,Expansion,11
+2024-11,Expansion,18
+2024-12,Expansion,5
+2025-01,Expansion,12
+2025-02,Expansion,8
+2025-03,Expansion,15
+2025-04,Expansion,10
+2025-05,Expansion,12
+2025-06,Expansion,9
+2025-07,Expansion,17
+2025-08,Expansion,14
+2025-09,Expansion,9
+2025-10,Expansion,8
+2025-11,Expansion,11
+2025-12,Expansion,8
+2026-01,Expansion,7
+2026-02,Expansion,11
+2026-03,Expansion,15
+2026-04,Expansion,6
+2026-05,Expansion,16
+2026-06,Expansion,14
+2026-07,Expansion,19
+2026-08,Expansion,12
+2026-09,Expansion,12
+2026-10,Expansion,13
+2026-11,Expansion,16
+2022-12,Amendment,17
+2023-01,Amendment,21
+2023-02,Amendment,14
+2023-03,Amendment,9
+2023-04,Amendment,20
+2023-05,Amendment,10
+2023-06,Amendment,10
+2023-07,Amendment,23
+2023-08,Amendment,12
+2023-09,Amendment,17
+2023-10,Amendment,14
+2023-11,Amendment,19
+2023-12,Amendment,17
+2024-01,Amendment,20
+2024-02,Amendment,16
+2024-03,Amendment,13
+2024-04,Amendment,17
+2024-05,Amendment,9
+2024-06,Amendment,18
+2024-07,Amendment,20
+2024-08,Amendment,16
+2024-09,Amendment,22
+2024-10,Amendment,6
+2024-11,Amendment,16
+2024-12,Amendment,15
+2025-01,Amendment,8
+2025-02,Amendment,17
+2025-03,Amendment,18
+2025-04,Amendment,14
+2025-05,Amendment,17
+2025-06,Amendment,20
+2025-07,Amendment,22
+2025-08,Amendment,17
+2025-09,Amendment,13
+2025-10,Amendment,11
+2025-11,Amendment,13
+2025-12,Amendment,11
+2026-01,Amendment,13
+2026-02,Amendment,17
+2026-03,Amendment,23
+2026-04,Amendment,10
+2026-05,Amendment,8
+2026-06,Amendment,17
+2026-07,Amendment,17
+2026-08,Amendment,19
+2026-09,Amendment,14
+2026-10,Amendment,13
+2026-11,Amendment,21
+2022-12,Add-on service,6
+2023-01,Add-on service,14
+2023-02,Add-on service,6
+2023-03,Add-on service,3
+2023-04,Add-on service,4
+2023-05,Add-on service,5
+2023-06,Add-on service,1
+2023-07,Add-on service,4
+2023-08,Add-on service,9
+2023-09,Add-on service,5
+2023-10,Add-on service,3
+2023-11,Add-on service,3
+2023-12,Add-on service,3
+2024-01,Add-on service,14
+2024-02,Add-on service,13
+2024-03,Add-on service,5
+2024-04,Add-on service,9
+2024-05,Add-on service,4
+2024-06,Add-on service,10
+2024-07,Add-on service,12
+2024-08,Add-on service,7
+2024-09,Add-on service,11
+2024-10,Add-on service,12
+2024-11,Add-on service,11
+2024-12,Add-on service,7
+2025-01,Add-on service,13
+2025-02,Add-on service,9
+2025-03,Add-on service,17
+2025-04,Add-on service,7
+2025-05,Add-on service,7
+2025-06,Add-on service,8
+2025-07,Add-on service,9
+2025-08,Add-on service,10
+2025-09,Add-on service,11
+2025-10,Add-on service,8
+2025-11,Add-on service,12
+2025-12,Add-on service,8
+2026-01,Add-on service,13
+2026-02,Add-on service,15
+2026-03,Add-on service,19
+2026-04,Add-on service,16
+2026-05,Add-on service,9
+2026-06,Add-on service,8
+2026-07,Add-on service,13
+2026-08,Add-on service,17
+2026-09,Add-on service,13
+2026-10,Add-on service,10
+2026-11,Add-on service,14
