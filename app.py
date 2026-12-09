@@ -101,7 +101,7 @@ fig.add_trace(go.Scatter(x=hist.index, y=hist.values, name="Past need (consultan
 fig.add_trace(go.Scatter(x=list(cap.month) + list(cap.month[::-1]),
                          y=list(cap.consultants_needed_high) + list(cap.consultants_needed[::-1]),
                          fill="toself", fillcolor="rgba(47,111,106,0.15)",
-                         line=dict(width=0), name="Up to the 80% high end", hoverinfo="skip"))
+                         mode="lines", line=dict(width=0), name="Up to the 80% high end", hoverinfo="skip"))
 fig.add_trace(go.Scatter(x=cap.month, y=cap.consultants_needed, name="Forecast need (expected)",
                          line=dict(color=ACCENT, width=3)))
 fig.add_hline(y=headcount, line_dash="dash", line_color="#b4413c",
@@ -124,7 +124,11 @@ st.dataframe(tbl.style.format({c: "{:+.1f}" if c.startswith("Gap") else "{:.1f}"
 st.subheader("Why the forecast looks like this")
 ex = model.explain()
 busiest = sorted(ex["month_vs_average"].items(), key=lambda kv: -kv[1])
-growth = ", ".join(f"{wt} {g:+.0%}" for wt, g in ex["yearly_growth"].items() if wt in included)
+def pct(x):
+    return "flat" if abs(x) < 0.005 else f"{x:+.0%}"
+
+
+growth = ", ".join(f"{wt} {pct(g)}" for wt, g in ex["yearly_growth"].items() if wt in included)
 st.markdown(
     f"- **Growth:** demand is growing each year by work type: {growth}.\n"
     f"- **Calendar:** the busiest months are {busiest[0][0]} ({busiest[0][1]:+.0%} vs. an "

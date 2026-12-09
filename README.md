@@ -7,14 +7,14 @@ Forecasts monthly go-live demand by work type and turns it into consultant hours
 | | |
 | --- | --- |
 | **AI technique** | Explainable machine-learning forecasting |
-| **Demo** | Coming soon (Streamlit Community Cloud) |
+| **Demo** | [capacity-forecaster.streamlit.app](https://capacity-forecaster.streamlit.app/) |
 | **Case study** | [docs/case-study.md](docs/case-study.md) |
 | **PRD** | [docs/prd.md](docs/prd.md) |
 | **Portfolio** | [portfolio.lean6.org](https://portfolio.lean6.org) |
 
 Part of an AI product management portfolio by **Topaz Montague**. Every project follows the same lifecycle: Discover & Define → Decide → Develop → Launch → Measure → Iterate.
 
-**Status:** in progress.
+**Status:** demo live; case study in review.
 
 ## Run it locally
 
