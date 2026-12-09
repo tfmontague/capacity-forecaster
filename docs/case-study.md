@@ -22,12 +22,17 @@
 
 ## Roadmap highlights
 
-- **Discover & Define:** Leaders decide headcount in consultant hours, not go-live counts, and won't act on a number they can't explain. The goal: see a shortfall 8 weeks ahead and beat "same month last year".
-- **Decide:** Of four options, one calendar shared across work types won: the lowest error in hours, and a forecast that explains itself in two sentences.
-- **Develop:** A synthetic 4-year dataset, a Poisson model with an exact 80% range, and an app that leads with the recommendation and keeps every assumption editable.
-- **Launch:** A two-quarter pilot with 2 teams against 2 control teams, widened only if staffing accuracy improves by 15 points without more overtime.
-- **Measure:** Error in consultant hours fell to 17.9% against 19.3% for the baseline, and the 80% range held 84% of the time (evaluation on synthetic data).
-- **Iterate:** A first "win" vanished on a rolling backtest, and 11.5% of the error proved to be pure randomness, which turned the product from one number into range-based planning.
+The project began in **Discover & Define**, where it became clear that implementation leaders decide headcount in consultant hours, not go-live counts, and won't act on a number they can't explain. That set the goal: see a shortfall 8 weeks ahead and beat "same month last year".
+
+In the **Decide** phase, I compared four options, and one calendar shared across all work types won: it had the lowest error in hours and a forecast that explains itself in two sentences.
+
+During **Develop**, I built a synthetic 4-year dataset, a Poisson model with an exact 80% range, and an app that leads with the recommendation and keeps every assumption editable.
+
+For **Launch**, the plan is a two-quarter pilot with two teams against two control teams, widened only if staffing accuracy improves by 15 points without more overtime.
+
+When it came to **Measure**, error in consultant hours fell to 17.9% against 19.3% for the baseline, and the 80% range held 84% of the time (evaluation on synthetic data).
+
+Finally, in **Iterate**, a first "win" vanished on a rolling backtest, and 11.5% of the error turned out to be pure randomness. That finding turned the product from a single number into range-based planning.
 
 ## Discover & Define
 
