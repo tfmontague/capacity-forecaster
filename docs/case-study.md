@@ -8,7 +8,7 @@
 | **Timeline** | 2 days, December 2026 |
 | **AI technique** | Explainable machine-learning forecasting (Poisson regression with a shared seasonal pattern) |
 | **Tools** | Python, scikit-learn, statsmodels, Streamlit, Claude |
-| **Links** | [Try the demo](https://capacity-forecaster.streamlit.app/) · [PRD](prd.md) · [Code](https://github.com/tfmontague/capacity-forecaster) |
+| **Links** | [Try it](https://portfolio.lean6.org/projects/capacity-forecaster-demo.html) · [Live app](https://capacity-forecaster.streamlit.app/) · [PRD](prd.md) · [Code](https://github.com/tfmontague/capacity-forecaster) · [Full case study](https://github.com/tfmontague/capacity-forecaster/blob/main/docs/case-study.md) |
 
 > Independent portfolio project built with synthetic data. Not affiliated with or endorsed by any employer or client.
 
@@ -19,6 +19,15 @@
 - **Result:** on a rolling backtest the model cut error in consultant hours to 17.9%, against 19.3% for "same month last year". The bigger finding was that 11.5% of the error is pure randomness, which changed the product from a single number to range-based planning. *(Evaluation on synthetic data.)*
 
 ---
+
+## Roadmap highlights
+
+- **Discover & Define:** Leaders decide headcount in consultant hours, not go-live counts, and won't act on a number they can't explain. The goal: see a shortfall 8 weeks ahead and beat "same month last year".
+- **Decide:** Of four options, one calendar shared across work types won: the lowest error in hours, and a forecast that explains itself in two sentences.
+- **Develop:** A synthetic 4-year dataset, a Poisson model with an exact 80% range, and an app that leads with the recommendation and keeps every assumption editable.
+- **Launch:** A two-quarter pilot with 2 teams against 2 control teams, widened only if staffing accuracy improves by 15 points without more overtime.
+- **Measure:** Error in consultant hours fell to 17.9% against 19.3% for the baseline, and the 80% range held 84% of the time (evaluation on synthetic data).
+- **Iterate:** A first "win" vanished on a rolling backtest, and 11.5% of the error proved to be pure randomness, which turned the product from one number into range-based planning.
 
 ## Discover & Define
 
