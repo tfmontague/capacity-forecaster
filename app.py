@@ -20,7 +20,7 @@ ACCENT = "#2EC4B6"   # teal
 MIST = "#8492B8"
 AMBER = "#F5A524"
 
-st.set_page_config(page_title="Implementation Capacity Forecaster", layout="wide")
+st.set_page_config(page_title="Implementation Capacity Forecaster", page_icon=str(Path(__file__).parent / "static" / "favicon.png"), layout="wide")
 
 
 @st.cache_data
