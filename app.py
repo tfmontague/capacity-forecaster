@@ -20,6 +20,8 @@ ACCENT = "#2EC4B6"   # teal
 MIST = "#8492B8"
 AMBER = "#F5A524"
 
+from site_header import site_header  # noqa: E402
+
 st.set_page_config(page_title="Implementation Capacity Forecaster", page_icon=str(Path(__file__).parent / "static" / "favicon.png"), layout="wide")
 
 
@@ -44,6 +46,7 @@ df = get_data()
 model = get_model()
 types = sorted(df.work_type.unique())
 
+site_header()
 st.caption(DISCLAIMER)
 st.title("Implementation Capacity Forecaster")
 st.write("Forecast go-live demand for the next six months and see whether your "
